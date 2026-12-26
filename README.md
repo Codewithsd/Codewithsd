@@ -1,23 +1,36 @@
-Hi there 👋, I'm santosh !
-🌱 Bioinformatician | Data Scientist | Research Enthusiast
-Welcome to my GitHub profile! I'm a passionate Bioinformatician and Data Analyst 
-with a strong background in computational biology and data analysis. 
-My work revolves around leveraging bioinformatics tools and data analytics to 
-derive meaningful insights from complex biological data.
+Hey there! 👋 I'm Santosh Dongare.
 
-🔬 About Me
-🎓 Education: I hold a Masters degree in Bioinformatics from BAMU university, chatrapati sambhajinagar.
-🧬 Expertise: My core competencies include sequence analysis, data visualization, data analysis, and the development of bioinformatics pipelines.
-💻 Programming Languages: I'm proficient in Python, R, and Bash scripting, with experience in SQL and data visualization libraries such as Matplotlib and ggplot2.
-🛠️ Tools & Technologies: I work extensively with tools like BLAST, Biopython, Bioconductor,Galaxy as well as data analysis platforms like Pandas, NumPy, and Scikit-learn.
-🔍 Research Interests: Genomics, Proteomics, Systems Biology, Data Integration, and Statistical Data Analysis.
-🌐 Collaboration: I enjoy collaborating on open-source projects, contributing to the scientific community, and applying data science techniques to biological research.
+Welcome to my little corner of GitHub!
 
-📊Data Analysis Highlights:
-Data Cleaning & Preprocessing: Expertise in cleaning, transforming, and preparing large biological datasets for analysis.
-Statistical Analysis: Proficient in applying statistical tests and models to uncover trends and patterns in biological data.
-Visualization: Skilled in creating informative and visually appealing data visualizations to effectively communicate findings.
-📫 Get in Touch
+I'm a Senior Scientific Data Curator who enjoys working with data, exploring technologies, and finding better ways to organize, manage, and make sense of information.
+With a background in Bioinformatics, I've developed an interest in the world of Data Management, Databases, Data Governance, and Data Engineering. I'm particularly fascinated by how well-structured data and efficient database systems can make information more meaningful and useful.
+
+💻 What I'm Exploring
+
+Working with SQL and relational databases.
+Building and managing databases using PostgreSQL, MySQL, and IBM Db2.
+Exploring Data Governance, Data Stewardship, and Data Quality.
+Using Python for data processing, cleaning, and automation.
+Learning about ETL workflows, data warehousing, and database design.
+
+🛠️ My Tech Stack
+Python, SQL ,PostgreSQL, MySQL, IBM Db2, Pandas, NumPy, R, Advance Excel
+
+🚀 What You'll Find Here
+This GitHub is where I document my learning, experiment with new technologies, and build projects around databases, data analysis, automation, and data management.
+Some of my work includes:
+SQL database design and analysis projects.
+Data warehousing and dimensional modeling.
+Python-based data processing and automation.
+Practical experiments with database technologies.
+
+🌱 A Little More About Me
+🎓 Master's graduate in Bioinformatics.
+💼 Currently working in scientific data curation.
+📚 Always learning something new about databases and data management.
+🔍 Interested in making data more accurate, organized, and accessible.
+🤝 Open to collaborating, sharing ideas, and learning from the developer community.
+🤝 Let's Connect!
 LinkedIn: https://linkedin.com/in/santosh-dongre -5323931b3/
 Twitter: 
 Email: sdongare270@gmail.com 
